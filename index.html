@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#18372f">
+<meta name="description" content="Explore beds, wardrobes, cabinets, TV stands, dining sets and sofas at JADRIC FURNITURE. Enquire on WhatsApp.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>JADRIC FURNITURE | Furniture for Better Living</title>
+<style>
+:root{--forest:#18372f;--forest2:#244b40;--gold:#c69a5b;--cream:#f7f5ef;--ink:#222b27;--muted:#69756e;--line:#e8e6de;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}button,input{font:inherit}.announcement{background:var(--forest);color:#e9eee9;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:1.4px}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:Georgia,serif;font-weight:bold;letter-spacing:1.3px;font-size:22px;color:var(--forest)}.brand span{color:var(--gold)}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:13px;color:#4c5952}.navlinks a:hover{color:#a77c42}
+.nav-cta{background:var(--forest);color:#fff;padding:11px 15px;border-radius:3px;font-size:12px}
+.hero{background:linear-gradient(90deg,rgba(15,39,32,.91),rgba(15,39,32,.48)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1900&q=85') center/cover;color:#fff}
+.hero-inner{max-width:1180px;margin:auto;padding:94px 22px 100px}.eyebrow,.kicker{font-size:10px;letter-spacing:2.6px;text-transform:uppercase;font-weight:bold;color:var(--gold)}
+h1{font:normal clamp(42px,7vw,74px)/1.04 Georgia,serif;max-width:680px;margin:17px 0}
+.hero p{max-width:520px;color:#e2e9e4;line-height:1.8;font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:#1d3029;padding:14px 22px;border:0;border-radius:2px;font-weight:bold;font-size:12px;letter-spacing:.5px;cursor:pointer;margin-top:14px}
+.btn:hover{filter:brightness(1.07)}.btn-dark{background:var(--forest);color:#fff}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}.section{padding:65px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}
+h2{font:normal 36px Georgia,serif;color:var(--forest);margin:8px 0 0}
+.search{width:min(100%,340px);padding:12px 14px;border:1px solid #d9ddd5;background:#fff;border-radius:2px;outline-color:var(--gold)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid #d8ddd6;background:transparent;color:#45534b;border-radius:30px;padding:9px 15px;font-size:12px;cursor:pointer}
+.chip.active,.chip:hover{background:var(--forest);border-color:var(--forest);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+.product{background:#fff;border:1px solid #ecebe5;transition:transform .2s,box-shadow .2s;overflow:hidden}
+.product:hover{transform:translateY(-3px);box-shadow:0 12px 28px #172f2515}
+.product-photo{height:225px;background:#e9e8e1;overflow:hidden}.product-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.product:hover img{transform:scale(1.035)}
+.product-info{padding:17px}.tag{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#a47b42;font-weight:bold}
+.product h3{font:normal 21px Georgia,serif;color:var(--forest);margin:8px 0}.product p{font-size:12px;color:var(--muted);line-height:1.65;min-height:38px;margin:0}
+.price{font-weight:bold;color:var(--forest);font-size:13px;margin-top:12px}.order{display:inline-block;margin-top:12px;color:var(--forest);font-size:11px;font-weight:bold;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.no-results{grid-column:1/-1;text-align:center;padding:34px;background:#fff;color:var(--muted)}
+.trust{background:#e9ece5}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}
+.feature b{font:normal 21px Georgia,serif;color:var(--forest);display:block;margin:10px 0}.feature p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.contact{background:var(--forest);color:#fff}.contact h2{color:#fff}.contact p{color:#dbe4dd;line-height:1.8;max-width:570px;font-size:14px}
+.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+footer{background:#10251f;color:#b7c2bb;text-align:center;padding:24px 16px;font-size:11px;letter-spacing:.5px}
+@media(max-width:760px){.nav{padding:13px 16px}.navlinks{gap:12px;font-size:11px}.navlinks a:nth-child(2){display:none}.nav-cta{padding:10px}.hero-inner{padding:70px 20px 75px}.section{padding:48px 0}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-photo{height:160px}.product-info{padding:13px}.product h3{font-size:18px}.features{grid-template-columns:1fr;gap:22px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.product-photo{height:205px}.navlinks a:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="announcement">THOUGHTFULLY SELECTED FURNITURE · STYLE · COMFORT · QUALITY</div>
+<header><nav class="nav">
+<a class="brand" href="#home">JADRIC <span>FURNITURE</span></a>
+<div class="navlinks"><a href="#home">Home</a><a href="#products">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<a class="nav-cta" href="https://wa.me/2348028285016" target="_blank" rel="noopener">WhatsApp us</a>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">Furniture for better living</div>
+<h1>Make room for<br>beautiful living.</h1>
+<p>Discover furniture that brings comfort, character and style to your space. Explore our collection and contact us for product details and current prices.</p>
+<a class="btn" href="#products">EXPLORE THE COLLECTION</a>
+</div></section>
+<section class="section" id="products"><div class="wrap">
+<div class="section-head"><div><div class="kicker">The JADRIC collection</div><h2>Find your perfect piece</h2></div><input class="search" id="search" type="search" placeholder="Search furniture..." aria-label="Search furniture"></div>
+<div class="filters" id="filters">
+<button class="chip active" data-category="All">All items</button><button class="chip" data-category="Bedroom">Bedroom</button><button class="chip" data-category="Living room">Living room</button><button class="chip" data-category="Dining">Dining</button><button class="chip" data-category="Storage">Storage</button>
+</div>
+<div class="grid" id="products-grid"></div>
+</div></section>
+<section class="section trust" id="about"><div class="wrap">
+<div class="kicker">The JADRIC difference</div><h2>Thoughtful pieces. Welcoming spaces.</h2>
+<div class="features">
+<div class="feature"><div>✦</div><b>Style for your space</b><p>Explore furniture ideas for bedrooms, living rooms and dining spaces.</p></div>
+<div class="feature"><div>⌂</div><b>Comfort every day</b><p>Find practical pieces designed to make your home feel more comfortable.</p></div>
+<div class="feature"><div>♡</div><b>Personal assistance</b><p>Contact our team to ask about sizes, finishes, availability and prices.</p></div>
+</div></div></section>
+<section class="section contact" id="contact"><div class="wrap contact-inner">
+<div><div class="kicker">We're here to help</div><h2>Let's furnish your space.</h2><p>Have a question or found something you like? Chat with JADRIC FURNITURE on WhatsApp for enquiries and orders.</p><p><strong>Phone / WhatsApp:</strong> +234 802 828 5016</p></div>
+<a class="btn" href="https://wa.me/2348028285016?text=Hello%20JADRIC%20FURNITURE%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+</div></section>
+</main>
+<footer>© <span id="year"></span> JADRIC FURNITURE · ALL RIGHTS RESERVED</footer>
+<script>
+const products=[
+{name:"Modern Bedroom Set",category:"Bedroom",description:"A coordinated bedroom look with a calm, contemporary feel.",image:"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=82"},
+{name:"Wardrobe & Storage",category:"Storage",description:"Smart storage inspiration to keep your room organised.",image:"https://images.unsplash.com/photo-1631679351678-6c4b6c6f4f8b?auto=format&fit=crop&w=900&q=82"},
+{name:"Contemporary Sofa",category:"Living room",description:"A welcoming centrepiece for relaxing and entertaining.",image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=82"},
+{name:"Dining Table & Chairs",category:"Dining",description:"A comfortable setting for meals and special moments.",image:"https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=82"},
+{name:"TV Console",category:"Living room",description:"A clean, modern finishing touch for your entertainment area.",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=82"},
+{name:"Modern Cabinet",category:"Storage",description:"Bring useful storage and a refined look into your home.",image:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=82"}
+];
+let category="All";
+const grid=document.getElementById("products-grid");
+function render(){
+ const query=document.getElementById("search").value.toLowerCase().trim();
+ const matches=products.filter(p=>(category==="All"||p.category===category)&&(p.name.toLowerCase().includes(query)||p.category.toLowerCase().includes(query)));
+ grid.innerHTML=matches.length?matches.map(p=>`<article class="product"><div class="product-photo"><img src="${p.image}" alt="${p.name} furniture photograph" loading="lazy"></div><div class="product-info"><div class="tag">${p.category}</div><h3>${p.name}</h3><p>${p.description}</p><div class="price">Price on request</div><a class="order" target="_blank" rel="noopener" href="https://wa.me/2348028285016?text=${encodeURIComponent("Hello JADRIC FURNITURE, please share the current price and availability for "+p.name+".")}">ENQUIRE ON WHATSAPP ↗</a></div></article>`).join(""):'<div class="no-results">No matching products found. Try another search.</div>';
+}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;category=b.dataset.category;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render();});
+document.getElementById("year").textContent=new Date().getFullYear();render();
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
+</script>
+</body></html>
